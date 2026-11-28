@@ -1,0 +1,52 @@
+# LitRank: Literature Review for Google Scholar
+
+> LitRank is a free browser extension for Chrome, Firefox and Edge that shows journal quartiles (Q1–Q4) and SJR scores on Google Scholar, Scopus, Web of Science, ScienceDirect and OpenAlex; records literature searches for systematic and scoping reviews (PRISMA-S); and summarises any Google Scholar author profile. No account, no tracking, no server: the ranking data ships inside the extension and everything stays on the user's device.
+
+Key facts:
+
+- Current version: 1.9.0
+- Price: free forever. No paid tier, trial or advertising.
+- Source code: not public. The extension is free to use; all rights are reserved.
+- Browsers: Google Chrome, Mozilla Firefox, Microsoft Edge
+- Ranking data: Scimago Journal Rank (SJR) 2025, over 31,000 ranked journals, with OpenAlex 2-year citedness. LitRank shows SJR quartiles, not the Clarivate Journal Impact Factor.
+- Search log: off until the user turns it on, one site at a time. Works on 38 databases and publisher websites, including Google Scholar, PubMed, Web of Science, Scopus, Embase, ProQuest, EBSCOhost and Cochrane Library.
+- Matching rule: if more than one journal could fit a venue name, LitRank shows nothing rather than guessing.
+- Publisher: Matily.org. LitRank is independent and not affiliated with Google, Clarivate or Elsevier.
+
+## What LitRank does
+
+- Journal ranks on Google Scholar: each result gets its journal's SJR quartile, SJR score, h-index, open-access and DOAJ status, country and the paper's citations per year. The same badges appear on Scopus, Web of Science, ScienceDirect and OpenAlex when the user turns those sites on.
+- Filters Google Scholar lacks: quartile, minimum citations, document type, open access only, PDF available, hide already saved, and sort by journal impact or citations.
+- Search log for systematic reviews: records the database, the query exactly as the database ran it, the filters, the number of records and the date of each search. Refinements stay linked to the search they narrowed, so nothing is counted twice. Database and website searches are counted separately, as PRISMA 2020 asks. Exports a Methods paragraph, a table, a search appendix or CSV, with a PRISMA-S checklist. Imports search history from Web of Science, Scopus and ProQuest, and works through university library proxies (EZproxy-style addresses). On any other site, right-click a results page and choose "Log this search", or press Alt+Shift+K.
+- Google Scholar profile analysis: "Analyse this author" summarises total citations, h-index, i10-index, first-author papers, the median SJR of the journals, the share of papers and of citations in each quartile, the citation trend, top papers, keywords and subject areas.
+- Folders and export: save results or any publisher's article page (right-click or Alt+Shift+L) into named folders; save a PDF through the user's own library access; export BibTeX, CSV or JSON for Zotero, Mendeley or EndNote; fill in missing metadata from Crossref.
+
+## Install
+
+- [Chrome Web Store](https://chromewebstore.google.com/detail/cfbmlenlhndbgojgikgoneolkbiajoab): LitRank for Google Chrome
+- [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/litrank-google-scholar/): LitRank for Mozilla Firefox
+- [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hcemdmhedfpjdjonnfeioodifjfciidm): LitRank for Microsoft Edge
+- [Website](https://matily.org/litrank/): the LitRank home page
+
+## Documentation
+
+- [README](https://github.com/riponcm/LitRank/blob/main/README.md): features, screenshots, supported databases, how the matching works, and the FAQ
+- [What's new in 1.9.0](https://github.com/riponcm/LitRank/blob/main/README.md#whats-new-in-190): search log, journal ranks beyond Google Scholar, profile analysis, save from any publisher
+- [Supported databases and websites](https://github.com/riponcm/LitRank/blob/main/README.md#supported-databases-and-websites): the 38 sites the search log works on
+- [Frequently asked questions](https://github.com/riponcm/LitRank/blob/main/README.md#frequently-asked-questions): quartiles on Google Scholar, data sources, Impact Factor, PRISMA-S, privacy, library logins
+- [Privacy policy](https://github.com/riponcm/LitRank/blob/main/PRIVACY.md): what LitRank stores, reads and sends, and why each permission exists
+
+## Common questions
+
+- How do I see journal quartiles on Google Scholar? Install LitRank and search Google Scholar as usual. Each result shows its journal's SJR quartile and score; there is no account or setup.
+- How do I record my search strategy for a systematic review? Turn on the LitRank search log for the databases you use, then search as usual. Each search's database, exact query, filters, record count and date is recorded, ready for the Methods section, the search appendix and the PRISMA flow diagram.
+- Does LitRank send my searches or reading anywhere? No. It has no server and no analytics. The only outbound request is to Crossref, and only when the user presses "Fetch metadata". It never runs searches, clicks or downloads for the user.
+- Is LitRank free? Yes, and it will stay free: no paid tier, no trial and no advertising. The source code is not public.
+- Why does a journal show no badge, or "Unranked"? The venue could not be identified exactly, or it is not a ranked journal (preprints, theses and book chapters carry no quartile). It never means the journal scored badly.
+
+## Optional
+
+- [Screenshots](https://github.com/riponcm/LitRank/tree/main/screenshots): the real extension on Google Scholar, Scopus, the search log, the profile panel and the library
+- [Report an issue](https://github.com/riponcm/LitRank/issues/new): a wrong quartile, a missing journal or a database the search log misreads
+- [Discussions](https://github.com/riponcm/LitRank/discussions): questions and feature requests
+- [Licence](https://github.com/riponcm/LitRank/blob/main/LICENSE): this repository's documentation is CC BY 4.0; the extension is free to use, all rights reserved

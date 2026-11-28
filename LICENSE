@@ -15,8 +15,12 @@ Summary:           https://creativecommons.org/licenses/by/4.0/
 
 THIS LICENCE COVERS THIS REPOSITORY ONLY.
 
-It does not cover the LitRank extension itself. The extension's source code will
-be released separately under the GNU General Public License v3.0. Third-party
+It does not cover the LitRank extension itself. The extension is free to use,
+and will stay free, but all rights are reserved: its source code is not
+published, and it may not be copied, modified or redistributed. Its terms are in
+the LICENSE file shipped inside the extension. Copies of versions before 1.9.0
+that were distributed under the GNU General Public License v3.0 remain under
+that licence. Third-party
 data and assets bundled with the extension keep their own licences, recorded in
 the NOTICE file distributed inside the extension package; some of that material
 is restricted to non-commercial use.
